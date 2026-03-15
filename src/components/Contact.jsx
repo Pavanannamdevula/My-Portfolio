@@ -41,7 +41,7 @@ export default function Contact() {
         {/* LINKEDIN */}
 
         <a
-          href="https://linkedin.com"
+          href="https://www.linkedin.com/in/pavan-anamdevula-b9573a2b7/"
           target="_blank"
           rel="noreferrer"
           className="contact-icon"
