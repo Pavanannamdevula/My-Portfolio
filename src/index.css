@@ -1,0 +1,441 @@
+/* ================= GLOBAL RESET ================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#020617);
+color:#e2e8f0;
+line-height:1.6;
+}
+
+/* ================= SECTIONS ================= */
+
+section{
+padding:100px 10%;
+}
+
+h2{
+font-size:32px;
+margin-bottom:20px;
+text-align:center;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+position:sticky;
+top:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(15,23,42,0.85);
+backdrop-filter:blur(10px);
+border-bottom:1px solid rgba(255,255,255,0.05);
+z-index:1000;
+}
+
+/* Logo container */
+
+.logo-container{
+display:flex;
+flex-direction:row;
+align-items:center;
+gap:10px;
+}
+/* Animated Logo */
+
+.logo-icon{
+font-size:22px;
+font-weight:700;
+color:#38bdf8;
+animation:spinLogo 6s linear infinite;
+}
+
+@keyframes spinLogo{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+/* Logo text */
+
+.logo{
+font-size:24px;
+font-weight:700;
+margin:0;
+}
+
+/* Navbar links */
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#cbd5f5;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#38bdf8;
+}
+
+/* GITHUB SECTION */
+
+.github{
+padding:80px 20px;
+text-align:center;
+}
+
+.github h2{
+font-size:32px;
+margin-bottom:40px;
+}
+
+/* stats cards */
+
+.github-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+margin-bottom:40px;
+}
+
+.github-container img{
+width:420px;
+max-width:100%;
+border-radius:15px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+transition:transform 0.3s ease;
+}
+
+.github-container img:hover{
+transform:translateY(-8px);
+}
+
+/* contribution graph */
+
+.github-graph img{
+width:900px;
+max-width:100%;
+border-radius:15px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+transition:transform 0.3s ease;
+}
+
+.github-graph img:hover{
+transform:translateY(-8px);
+}
+
+/* ================= HERO ================= */
+
+.hero{
+min-height:70vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+gap:10px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero h2{
+font-size:26px;
+margin-bottom:10px;
+}
+
+.hero p{
+max-width:550px;
+margin-bottom:15px;
+color:#94a3b8;
+}
+
+.hero-buttons{
+display:flex;
+gap:10px;
+margin-top:10px;
+}
+
+/* Buttons */
+
+.btn{
+padding:12px 28px;
+background:#38bdf8;
+border:none;
+border-radius:8px;
+color:white;
+font-weight:600;
+cursor:pointer;
+margin-right:10px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 25px rgba(56,189,248,0.4);
+}
+
+.btn-outline{
+padding:12px 28px;
+border:2px solid #38bdf8;
+border-radius:8px;
+color:#38bdf8;
+background:transparent;
+cursor:pointer;
+font-weight:600;
+}
+
+.btn-outline:hover{
+background:#38bdf8;
+color:white;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+text-align:center;
+}
+
+.about p{
+max-width:700px;
+margin:auto;
+margin-bottom:15px;
+color:#94a3b8;
+}
+
+/* ================= SKILLS ================= */
+
+.skills{
+text-align:center;
+}
+
+.skill-grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+margin-top:30px;
+}
+
+.skill-card{
+padding:12px 20px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.05);
+border-radius:10px;
+transition:0.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-5px);
+background:#1e293b;
+}
+
+/* ================= PROJECTS ================= */
+
+.projects{
+text-align:center;
+}
+
+.project-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.project-card{
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:12px;
+border:1px solid rgba(255,255,255,0.05);
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+.project-card h3{
+margin-bottom:10px;
+color:#38bdf8;
+}
+
+.project-card p{
+color:#94a3b8;
+margin-bottom:10px;
+}
+
+.project-card a{
+text-decoration:none;
+color:#38bdf8;
+font-weight:600;
+}
+
+.project-buttons{
+display:flex;
+justify-content:center;
+margin-top:15px;
+}
+
+.project-buttons a{
+text-decoration:none;
+padding:10px 18px;
+background:#38bdf8;
+color:white;
+border-radius:8px;
+font-size:14px;
+font-weight:500;
+transition:all 0.3s ease;
+}
+
+
+.project-buttons a:hover{
+background:#0ea5e9;
+transform:translateY(-2px);
+}
+
+/* ================= EXPERIENCE ================= */
+
+.experience{
+text-align:center;
+}
+
+.exp-card{
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:12px;
+margin-top:20px;
+border:1px solid rgba(255,255,255,0.05);
+transition:0.3s;
+}
+
+.exp-card:hover{
+transform:translateY(-6px);
+box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+padding:80px 20px;
+text-align:center;
+}
+
+.contact h2{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.contact-detail{
+font-size:13px;
+margin-top:8px;
+color:#94a3b8;
+text-align:center;
+word-break:break-all;
+}
+
+.contact-text{
+color:#94a3b8;
+margin-bottom:40px;
+}
+
+/* icons container */
+
+.contact-icons{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+/* icon card */
+
+.contact-icon{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+width:120px;
+height:120px;
+border-radius:12px;
+background:#1e293b;
+text-decoration:none;
+color:white;
+font-size:28px;
+transition:all 0.3s ease;
+}
+
+.contact-icon span{
+font-size:14px;
+margin-top:8px;
+}
+
+/* hover effect */
+
+.contact-icon:hover{
+background:#38bdf8;
+transform:translateY(-6px);
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer{
+margin-top:80px;
+text-align:center;
+padding:30px;
+border-top:1px solid rgba(255,255,255,0.05);
+color:#94a3b8;
+}
+
+.socials{
+margin-top:10px;
+}
+
+.socials a{
+margin:0 10px;
+color:#38bdf8;
+text-decoration:none;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+.nav-links{
+display:none;
+}
+
+}
